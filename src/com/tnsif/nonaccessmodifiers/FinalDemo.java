@@ -1,10 +1,11 @@
 package com.tnsif.nonaccessmodifiers;
 
-final class FinalDemo {
+class FinalDemo {
 	
-	final int Var = 100;
+	int Var = 100;
+	int Max = 100;
 	
-	final void display() {
+	void display() {
 		System.out.println("show the value of max: "+Max);
 	}
 
